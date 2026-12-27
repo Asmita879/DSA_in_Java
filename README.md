@@ -18,4 +18,12 @@ Learning journey started in 2025.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Asmita879/DSA_in_Java/tree/master/0004-median-of-two-sorted-arrays) |
+## Two Pointers
+|  |
+| ------- |
+| [0151-reverse-words-in-a-string](https://github.com/Asmita879/DSA_in_Java/tree/master/0151-reverse-words-in-a-string) |
+## String
+|  |
+| ------- |
+| [0151-reverse-words-in-a-string](https://github.com/Asmita879/DSA_in_Java/tree/master/0151-reverse-words-in-a-string) |
 <!---LeetCode Topics End-->
