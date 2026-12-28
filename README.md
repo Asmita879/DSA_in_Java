@@ -10,6 +10,7 @@ Learning journey started in 2025.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Asmita879/DSA_in_Java/tree/master/0004-median-of-two-sorted-arrays) |
+| [0014-longest-common-prefix](https://github.com/Asmita879/DSA_in_Java/tree/master/0014-longest-common-prefix) |
 ## Binary Search
 |  |
 | ------- |
@@ -25,6 +26,7 @@ Learning journey started in 2025.
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Asmita879/DSA_in_Java/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/Asmita879/DSA_in_Java/tree/master/0151-reverse-words-in-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Asmita879/DSA_in_Java/tree/master/1903-largest-odd-number-in-string) |
 ## Math
@@ -35,4 +37,8 @@ Learning journey started in 2025.
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/Asmita879/DSA_in_Java/tree/master/1903-largest-odd-number-in-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Asmita879/DSA_in_Java/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
