@@ -28,6 +28,7 @@ Learning journey started in 2025.
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Asmita879/DSA_in_Java/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/Asmita879/DSA_in_Java/tree/master/0151-reverse-words-in-a-string) |
+| [0205-isomorphic-strings](https://github.com/Asmita879/DSA_in_Java/tree/master/0205-isomorphic-strings) |
 | [0796-rotate-string](https://github.com/Asmita879/DSA_in_Java/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Asmita879/DSA_in_Java/tree/master/1903-largest-odd-number-in-string) |
 ## Math
@@ -46,4 +47,8 @@ Learning journey started in 2025.
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Asmita879/DSA_in_Java/tree/master/0796-rotate-string) |
+## Hash Table
+|  |
+| ------- |
+| [0205-isomorphic-strings](https://github.com/Asmita879/DSA_in_Java/tree/master/0205-isomorphic-strings) |
 <!---LeetCode Topics End-->
